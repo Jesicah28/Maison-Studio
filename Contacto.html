@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/variables.css">
+    <link rel="stylesheet" href="./CSS/general.css">
+</head>
+<body>
+
+    <header class="menu">
+        <div class="menu-logo">
+            <a href="./index.html">
+                <img src="./assets/Interior Design-02 4.png" alt="Logo Maison Studio">
+            </a>
+        </div>
+
+        <nav class="texto_menu">
+            <a href="./index.html">INICIO</a>
+            <a href="./Sevicios.html">SERVICIOS</a>
+            <a href="./Proyectos.html">PROYECTOS</a>
+            <a href="./Contacto.html">CONTACTO</a>
+        </nav>
+
+        <button class="menu-toggle" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <div class="menu-overlay">
+        <button class="menu-close" aria-label="Cerrar menú">✕</button>
+        <div class="menu-overlay-logo">
+            <img src="./assets/Interior Design-02 4.png" alt="Logo Maison Studio">
+        </div>
+        <nav class="menu-overlay-links">
+            <a href="./index.html">INICIO</a>
+            <a href="./Sevicios.html">SERVICIOS</a>
+            <a href="./Proyectos.html">PROYECTOS</a>
+            <a href="./Contacto.html">CONTACTO</a>
+        </nav>
+    </div>
+
+    <img src="./assets/imagen_header_contacto.png" alt="">
+
+    <section class="Services4">
+        <div class="contenedor-texto">
+            <h3 class="textoH3">"DISEÑAMOS PROYECTOS PARA PERSONAS COMO TÚ"</h3>
+            <p class="texto3-P">Pide presupuesto sin compromiso a través de nuestro formulario online, haciéndonos una llamada telefónica o visitando nuestro estudio.</p>
+        </div>
+    </section>
+
+    <section class="contenedor-form">
+        <div class="contacto-1">
+            <div>
+                <h3 class="textoH3">ESTAMOS AQUÍ PARA ATENDERTE</h3>
+            </div>
+            <div class="contacto-2">
+                <p class="textoP">CONTACTO</p>
+                <p class="textoP">info@maisonstudio.com</p>
+                <p class="textoP">+34 91 348 72 15</p>
+            </div>
+            <div class="contacto-2">
+                <p class="textoP">DIRECCIÓN</p>
+                <p class="textoP">Calle de José Ortega y Gasset, 28 - 28006 Madrid, España</p>
+            </div>
+        </div>
+
+        <div class="formulario">
+            <h2 class="form-titulo">¿COMENZAMOS A TRABAJAR JUNTOS?</h2>
+
+            <form class="form">
+                <div class="form-grupo">
+                    <label class="form-label">Nombre completo</label>
+                    <input class="form-input" type="text" placeholder="">
+                </div>
+
+                <div class="form-grupo">
+                    <label class="form-label">Número de teléfono</label>
+                    <input class="form-input" type="tel" placeholder="">
+                </div>
+
+                <div class="form-grupo">
+                    <label class="form-label">Email</label>
+                    <input class="form-input" type="email" placeholder="">
+                </div>
+
+                <div class="form-grupo">
+                    <label class="form-label">Detalles de la reforma</label>
+                    <textarea class="form-textarea" rows="5"></textarea>
+                </div>
+
+                <p class="form-aviso">Tus datos serán tratados de forma confidencial y utilizados únicamente para gestionar tu solicitud.</p>
+                <button class="form-boton" type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+
+    <section class="section6">
+        <h2 class="texto2-H2">CONOCE NUESTROS <b>PROYECTOS MÁS RECIENTES</b> </h2>
+        <a href="./Proyectos.html" class="button">Ver proyectos</a>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-logo">
+            <img src="./assets/Logo-footer.png" alt="">
+        </div>
+        <div class="footer-cont1">
+            <p><b>Contacto</b></p>
+            <p>info@maisonstudio.com</p>
+            <p>+34 91 348 72 15</p>
+            <p>Calle de José Ortega y Gasset, 28 - 28006 Madrid, España</p>
+        </div>
+        <div>
+            <p><b>Nuestros servicios</b></p>
+            <ul style="list-style:none; margin-top:8px; display:flex; flex-direction:column; gap:8px;">
+                <li>Cocinas</li>
+                <li>Baños</li>
+                <li>Habitaciones</li>
+                <li>Oficinas</li>
+                <li>Exteriores</li>
+                <li>Muebles</li>
+            </ul>
+        </div>
+    </footer>
+
+    <section class="section7">
+        <p class="textoP">© Copyright Maison Studio All Rights Reserved</p>
+    </section>
+
+    <script>
+        const toggle = document.querySelector('.menu-toggle');
+        const close = document.querySelector('.menu-close');
+        const overlay = document.querySelector('.menu-overlay');
+
+        toggle.addEventListener('click', () => {
+            overlay.classList.add('open');
+            document.body.style.overflow = 'hidden';
+        });
+
+        close.addEventListener('click', () => {
+            overlay.classList.remove('open');
+            document.body.style.overflow = '';
+        });
+    </script>
+
+</body>
+</html>
